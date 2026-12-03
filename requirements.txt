@@ -1,0 +1,5 @@
+# Install the CUDA builds of torch and torchvision first (see README.md).
+numpy==1.24.2
+Pillow==11.3.0
+timm==0.9.16
+tqdm==4.65.2

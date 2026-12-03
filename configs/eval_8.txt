@@ -1,0 +1,9 @@
+--dataset nyu
+--encoder large07
+--checkpoint_path trained_models/gdnet_nyu_x8.pth
+--data_path data/NYUv2/official_splits
+--output_dir vis_results
+--scale 8
+--max_depth 10
+--min_depth_eval 1e-3
+--max_depth_eval 10

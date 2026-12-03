@@ -1,0 +1,19 @@
+--model_name gdnet_x8
+--encoder large07
+--pretrain pretrained/swin_large_patch4_window7_224_22k.pth
+--dataset nyu
+--data_path data/NYUv2/official_splits
+--batch_size 4
+--num_epochs 400
+--learning_rate 2e-4
+--end_learning_rate 5e-6
+--num_threads 0
+--max_depth 10
+--log_directory logs
+--scale 8
+--patch_size 256
+--log_freq 200
+--do_online_eval
+--eval_freq 200
+--min_depth_eval 1e-3
+--max_depth_eval 10
