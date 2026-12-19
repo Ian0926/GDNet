@@ -3,10 +3,9 @@ import random
 
 def get_patch_lr(image, depth, lr, patch_size, scale):
     height, width = image.shape[:2]
-    x = random.randrange(width - patch_size)
-    y = random.randrange(height - patch_size)
-    lr_x = x // scale
-    lr_y = y // scale
+    lr_x = random.randrange((width - patch_size) // scale + 1)
+    lr_y = random.randrange((height - patch_size) // scale + 1)
+    x, y = lr_x * scale, lr_y * scale
     lr_size = patch_size // scale
 
     return (
